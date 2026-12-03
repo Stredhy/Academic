@@ -3,11 +3,20 @@ En progreso [ ⏳ ]    |
 Pendiente [ ❗ ]      |
 No realizado [ ❌ ]   |
 Prioridad [ ❗🔴❗ ] | 
-______________________|
+	
+-----------------------------+
+Pendientes de fin de semestre|
+-----------------------------+
+Cyberseguridad: proyecto - [ ✅ ]
+Algoritmos: proyecyo, examen - [ ❗ , ❗ ]
+Metodos: ultimos 3 actividades - [ ❗ ]
+IoT: examen AWS - [ ❗ ]
+Mineria: ultimo examen - [ ❗ ]
+Calidad: entrega de dashboard - [ ❗ ]
+------------------------------
 
 Seguridad de la Información e Infraestructura Tecnológica 
 [ ✅ ] - Instrucciones para la Elaboración de un Reporte de Ataque de Hacking en un Ambiente Controlado y Virtualizado
-[ ❗ ] - Instrucciones para la Elaboración de un Reporte de Ataque de Hacking en un Ambiente Controlado y Virtualizado
 
 Algoritmos Metaheurísticos 
 [  ] - 
@@ -22,4 +31,4 @@ Internet de las Cosas
 [  ] - 
 
 Calidad de Software
-[ ⏳ ] - Dashboard
+[ ✅ ] - Dashboard

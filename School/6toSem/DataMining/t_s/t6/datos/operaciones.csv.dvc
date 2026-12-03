@@ -1,0 +1,5 @@
+outs:
+- md5: bf378626416414027e1d14f89503af06
+  size: 13356
+  hash: md5
+  path: operaciones.csv
